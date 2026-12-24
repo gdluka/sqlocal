@@ -40,7 +40,7 @@ export class SQLiteOpfsDriver
 			this.sqlite3 = await this.sqlite3InitModule();
 		}
 
-		if (!('opfs' in this.sqlite3)) {
+		if (typeof this.sqlite3.oo1.OpfsDb !== 'function') {
 			throw new Error('OPFS not available');
 		}
 
